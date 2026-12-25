@@ -1,0 +1,8 @@
+{
+  "name": "Traceur OCaml",
+  "short_name": "Traceur",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1e1e1e",
+  "theme_color": "#1e1e1e"
+}
